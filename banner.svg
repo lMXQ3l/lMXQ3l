@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111116"/>
+      <stop offset="1" stop-color="#26244a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.86" cy="0.25" r="0.55">
+      <stop offset="0" stop-color="#7c74ff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#7c74ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.05" cy="1" r="0.5">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="300" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="28" fill="url(#glow)"/>
+  <rect width="1200" height="300" rx="28" fill="url(#glow2)"/>
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="28" fill="none" stroke="#2c2c36"/>
+
+  <!-- Deko-Punkte -->
+  <g fill="#7c74ff" opacity="0.35">
+    <circle cx="880" cy="60" r="3"/><circle cx="910" cy="250" r="2"/><circle cx="1140" cy="245" r="3"/>
+    <circle cx="820" cy="210" r="2"/><circle cx="1150" cy="70" r="2"/>
+  </g>
+
+  <!-- App-Symbol -->
+  <rect x="955" y="70" width="160" height="160" rx="38" fill="#4f46e5"/>
+  <path d="M999 152 L1024 176 L1072 124" fill="none" stroke="#ffffff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Text -->
+  <text x="72" y="118" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif"
+        font-size="22" font-weight="600" letter-spacing="3" fill="#7c74ff">HELLO, WORLD</text>
+  <text x="72" y="178" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif"
+        font-size="58" font-weight="700" fill="#ececf1">Hi there, I'm lMXQ3l</text>
+  <text x="72" y="226" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif"
+        font-size="26" fill="#a9a9ba">Turning ideas into apps, tools &amp; experiments.</text>
+</svg>
